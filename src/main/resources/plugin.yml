@@ -1,0 +1,12 @@
+name: OrbitalStrike
+version: 1.0
+main: plugin.orbitalstrike.OrbitalStrike
+api-version: 1.20
+commands:
+  orbitalstrike:
+    description: Open the Orbital Strike UI
+    usage: /orbitalstrike
+permissions:
+  orbitalstrike.use:
+    description: Allows usage of the orbital strike system
+    default: op

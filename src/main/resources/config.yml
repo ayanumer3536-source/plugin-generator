@@ -1,0 +1,6 @@
+# Orbital Strike Config
+max_uses: 3
+tnt_count: 50
+tnt_height: 60
+cooldown_seconds: 30
+disable_block_damage: false
